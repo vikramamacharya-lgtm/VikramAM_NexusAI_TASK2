@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multihop-document-agent"
+version = "0.1.0"
+description = "A LangGraph agent that investigates questions across local documents with citations."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "langchain>=0.3.20,<2.0",
+  "langchain-google-genai>=4.0.0,<5.0",
+  "langchain-community>=0.3.18,<2.0",
+  "langgraph>=0.3.5,<2.0",
+  "faiss-cpu>=1.10.0",
+  "pypdf>=5.3.0",
+  "python-dotenv>=1.0.1",
+]
+
+[project.optional-dependencies]
+dev = ["ruff>=0.11.0"]
+
+[project.scripts]
+doc-agent = "multihop_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
