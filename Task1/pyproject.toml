@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nexusai-task1-rag"
+version = "0.1.0"
+description = "Evidence-based RAG research assistant for the Panama Papers corpus."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "langchain>=0.3.20,<2.0",
+  "langchain-community>=0.3.18,<2.0",
+  "langchain-google-genai>=4.0.0,<5.0",
+  "langchain-text-splitters>=0.3.6,<2.0",
+  "faiss-cpu>=1.10.0",
+  "streamlit>=1.44.0",
+  "python-dotenv>=1.0.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

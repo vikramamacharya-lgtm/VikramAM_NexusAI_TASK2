@@ -1,0 +1,12 @@
+# API credentials and Python environments
+**/.env
+**/.venv/
+**/__pycache__/
+**/*.py[cod]
+
+# Generated vector indexes and build output
+**/.index/
+**/.ruff_cache/
+**/build/
+**/dist/
+**/*.egg-info/

@@ -8,7 +8,7 @@ recording so the key stays private. The sample organizations and people are fict
 
 ## 0:00–0:25 — Introduction
 
-**Show:** The `Task-2` folder.
+**Show:** The `Task2` folder.
 
 **Say:**
 

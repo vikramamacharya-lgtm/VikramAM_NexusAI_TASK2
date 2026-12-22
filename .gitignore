@@ -1,9 +1,10 @@
-.env
-.venv/
-__pycache__/
-*.py[cod]
-.index/
-.ruff_cache/
-dist/
-build/
-*.egg-info/
+# Keep credentials and local Python environments out of Git.
+**/.env
+**/.venv/
+**/__pycache__/
+**/*.py[cod]
+**/.index/
+**/.ruff_cache/
+**/build/
+**/dist/
+**/*.egg-info/
