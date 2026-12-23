@@ -156,11 +156,7 @@ Task2/
 └── README.md
 ```
 
-## Short video
 
-Record a 2–3 minute screen walkthrough following [`docs/demo_script.md`](docs/demo_script.md).
-The script demonstrates a cross-document relationship question and an evidence-gap question.
-Do not include your API key in the recording.
 
 ## Push to GitHub
 
