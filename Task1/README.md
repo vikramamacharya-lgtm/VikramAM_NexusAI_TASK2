@@ -99,5 +99,7 @@ Google products. Use the provided sample corpus or other non-sensitive material 
 - `src/task1_rag/rag.py` — metadata loading, chunking, FAISS indexing, retrieval, and grounded
   answer generation.
 - `data/NexusAI_Task1_Dataset/` — supplied corpus, metadata, and benchmark questions.
-demo video
+
+
+demo video google drive
 https://drive.google.com/file/d/1PHsCxigR4FZbPKzPR97f4DnTK3P3ae9H/view?usp=drivesdk
